@@ -1,3 +1,7 @@
 base
+<<<<<<< HEAD
 verde commit 1
+=======
+azul commit 1
+>>>>>>> fac/i20233tn058-003
 azul commit 2
